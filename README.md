@@ -1,4 +1,4 @@
-# LangChain Requests
+# Multi-Model-AI-Chat
 
 A collection of small Python projects exploring LLMs, multi-model conversations, and API integrations using LangChain, LiteLLM, OpenAI-compatible APIs, and Groq.
 
